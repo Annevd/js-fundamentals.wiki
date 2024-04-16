@@ -68,5 +68,46 @@ Dit zal een nieuwe string teruggeven waarvan alle tekens in hoofdletters zijn:
 Gebruik `console.log` om dingen voor jezelf te visualiseren.
 Het is geen vervanger voor `return`. Gebruik het om te debuggen!
 
+### Character Access
 
+Je kunt een specifiek karakter in een string aanroepen door de vierkante haakjes syntax `[]` te gebruiken.
+Je moet dan de index van het karakter invullen dat je wilt aanroepen, beginnend vanaf `0`.
+
+**Bijvoorbeeld:**
+```JS
+const language = "JavaScript";
+
+language[0]; //first character J
+language[1]; //second character a
+language[2]; //third character v
+```
+**In de `console.log` kan je het zo weergeven:**
+```JS
+console.log(language[1]);
+```
+
+### Combining it with length
+
+Je kan dit ook combineren met de `.length` property.
+
+**In dit voorbeeld pak je het een na laatste karakter:**
+```JS
+const language = "JavaScript";
+
+language[ language.length - 2 ]; // "p" because it's the second to last character from "JavaScript"
+```
+
+### The `.at(index)` method
+
+De `.at()` method maakt het mogelijk om een ​​karakter op een index te lezen (die ook negatief kan zijn).
+
+**Bijvoorbeeld:**
+```JS
+const language = "JavaScript";
+language.at(0); // "J"
+language.at(1); // "a"
+language.at(-1); // "t"
+language.at(-2); // "p"
+```
+Wanneer je een negative index wil gebruiken, gebruik dan altijd `.at(index)` in plaats van `.length`.
 
