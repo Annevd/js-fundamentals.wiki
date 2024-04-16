@@ -13,8 +13,13 @@ function sum(x, y) {
     return x + y;
 }
 ```
-Met deze functie (_sum_) kun je twee waardes bij elkaar optellen. Deze waardes vul je in binnen de haakjes na _sum_. 
-Het resultaat wordt vervolgens teruggegeven.
+Met deze functie (_sum_) kun je twee waardes bij elkaar optellen. Hetzelfde geldt voor multiplication:
+
+```JS
+function sum(x, y) {
+    return x * y;
+}
+```
 
 **Returning the result:**
 
