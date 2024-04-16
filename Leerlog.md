@@ -1,4 +1,4 @@
-# week 1
+# 🔴 week 1
 
 Vandaag ben ik begonnen met de eerste lessen van https://learnjavascript.online/.
 
