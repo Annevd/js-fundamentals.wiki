@@ -19,7 +19,7 @@ function sum(x, y) {
 }
 ```
 
-### Returning the result:
+### Returning the result
 
 In Javascript _**moet**_ je iets teruggeven binnen de functie (bijvoorbeeld _**`return`**_). Vergeet je dit, dan komt je functie terug als "_**`undefined`**_".
 
