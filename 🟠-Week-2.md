@@ -6,7 +6,7 @@ Een substring is een deel of een gedeelte van een string. Bijvoorbeeld, "rain" i
 
 Bij het werken met strings moet je vaak maar een paar characters van een string hebben in plaats van allemaal. Daarom gebruiken we de substring-methode.
 
-## Substring signature
+### Substring signature
 
 Bij het aanroepen van een substring kun je 2 parameters meegeven, namelijk `indexStart` en `indexEnd`.
 
@@ -23,7 +23,7 @@ const language = "JavaScript";
 language.substring(1, 4); //"ava"
 ```
 
-## Optional parameters
+### Optional parameters
 
 `indexEnd` is optioneel. Je kunt alleen `indexStart` doorgeven en het zal aannemen dat `indexEnd` gelijk is aan de lengte van de string.
 
@@ -65,3 +65,25 @@ let name = "Sam";
 name += " Blue";
 console.log(name); // "Sam Blue"
 ```
+
+## Template strings
+
+### Your first template string
+
+```JS
+`This is a template string`
+``` 
+Het enige verschil is dat de strings beginnen en eindigen met een _backtick_ character ``` ` ```.
+
+### Multiline strings
+
+Template strings kunnen over meerdere regels verdeeld staan. Met een normale string kan dit niet.
+
+**Voorbeeld:**
+```JS
+let text = `This is a multiline
+string that
+just works!`
+```
+
+### Interpolation
