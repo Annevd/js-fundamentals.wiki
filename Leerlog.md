@@ -1,4 +1,4 @@
-# 🔴 week 1
+# 🔴 Week 1
 
 Vandaag ben ik begonnen met de eerste lessen van https://learnjavascript.online/.
 
@@ -111,3 +111,4 @@ language.at(-2); // "p"
 ```
 Wanneer je een negative index wil gebruiken, gebruik dan altijd `.at(index)` in plaats van `.length`.
 
+# 🟠 Week 2
