@@ -34,3 +34,34 @@ language.substring(4); //"Script"
 ```
 
 `indexEnd` is in dit voorbeeld dan 10.
+
+## Plus operator
+
+Je kan '+' gebruiken om getallen bij elkaar op te tellen, maar ook om twee strings bij elkaar te zetten (concatenation).
+
+**Voorbeeld 1:**
+```JS
+"Hello" + "World" //"HelloWorld"
+```
+**Voorbeeld 2:**
+```JS
+let prefix = "Mrs.";
+let name = "Sam";
+let string = prefix + " " + name; // "Mrs. Sam"
+```
+Dit kan ook met string interpolation (zie latere les).
+
+### += Operator
+
+**Je kan dit:**
+```JS
+let name = "Sam";
+name = name + " Blue";
+console.log(name); // "Sam Blue"
+``` 
+**Herschrijven naar dit:**
+```JS
+let name = "Sam";
+name += " Blue";
+console.log(name); // "Sam Blue"
+```
