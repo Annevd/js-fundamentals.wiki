@@ -1,3 +1,3 @@
 Welcome to the js-fundamentals wiki!
 
-- [Leerlog]()
+- [Leerlog](https://github.com/Annevd/js-fundamentals/wiki/Leerlog)
