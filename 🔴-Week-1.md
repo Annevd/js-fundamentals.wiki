@@ -1,8 +1,6 @@
-# 🔴 Week 1
-
 Vandaag ben ik begonnen met de eerste lessen van https://learnjavascript.online/.
 
-## Basic functions
+# Basic functions
 
 **Sum()**
 
@@ -19,18 +17,18 @@ function sum(x, y) {
 }
 ```
 
-### Returning the result
+## Returning the result
 
 In Javascript _**moet**_ je iets teruggeven binnen de functie (bijvoorbeeld _**`return`**_). Vergeet je dit, dan komt je functie terug als "_**`undefined`**_".
 
 Het keyword _**`return`**_ stopt en verlaat de functie ook.
 Alles wat in de functie ná `return` komt wordt dan niet meer uitgevoerd.
 
-## Strings
+# Strings
 
 Om een string te maken kan je gebruikt maken van single quotes(`''`) of double quotes(`""`). Hier zit geen verschil in.
 
-### String property
+## String property
 
 De property `.length` wordt gebruikt om de lengte van een string terug te geven.
 
@@ -46,7 +44,7 @@ text.length; // 11
 ```
 De eigenschap `.length` is al pre-computed (voorgecalculeerd); daarom heeft het geen haakjes nodig.
 
-### Basic String methods
+## Basic String methods
 
 - **`.toLowerCase()`**:
 
@@ -63,12 +61,12 @@ Dit zal een nieuwe string teruggeven waarvan alle tekens in hoofdletters zijn:
 "red".toUpperCase(); // "RED";
 ```
 
-### Visualize a variable (or expression)
+## Visualize a variable (or expression)
 
 Gebruik `console.log` om dingen voor jezelf te visualiseren.
 Het is geen vervanger voor `return`. Gebruik het om te debuggen!
 
-### Character Access
+## Character Access
 
 Je kunt een specifiek karakter in een string aanroepen door de vierkante haakjes syntax `[]` te gebruiken.
 Je moet dan de index van het karakter invullen dat je wilt aanroepen, beginnend vanaf `0`.
@@ -86,7 +84,7 @@ language[2]; //third character v
 console.log(language[1]);
 ```
 
-### Combining it with length
+## Combining it with length
 
 Je kan dit ook combineren met de `.length` property.
 
@@ -97,7 +95,7 @@ const language = "JavaScript";
 language[ language.length - 2 ]; // "p" because it's the second to last character from "JavaScript"
 ```
 
-### The `.at(index)` method
+## The `.at(index)` method
 
 De `.at()` method maakt het mogelijk om een ​​karakter op een index te lezen (die ook negatief kan zijn).
 
@@ -110,7 +108,3 @@ language.at(-1); // "t"
 language.at(-2); // "p"
 ```
 Wanneer je een negative index wil gebruiken, gebruik dan altijd `.at(index)` in plaats van `.length`.
-
-# 🟠 Week 2
-
-###
