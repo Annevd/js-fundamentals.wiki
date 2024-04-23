@@ -49,7 +49,7 @@ let prefix = "Mrs.";
 let name = "Sam";
 let string = prefix + " " + name; // "Mrs. Sam"
 ```
-Dit kan ook met string interpolation (zie latere les).
+Dit kan ook met string interpolation ([zie latere les](https://github.com/Annevd/js-fundamentals/wiki/%F0%9F%9F%A0-Week-2#interpolation)).
 
 ### += Operator
 
@@ -87,3 +87,11 @@ just works!`
 ```
 
 ### Interpolation
+
+Template strings ondersteunen interpolation. Dit betekent dat je een variabele in je string kunt schrijven en de waarde ervan kunt krijgen. De syntax is `${variableName}`.
+
+**Voorbeeld:**
+```JS
+let language = "JavaScript";
+`I am learning ${language}`; //"I am learning JavaScript";
+```
