@@ -55,3 +55,18 @@ Radix 2 representeert binary. Een systeem dat door computers gebruikt wordt.
 
 Zelfs als de radix een optionele parameter is, moet je deze niet overslaan. Dat is omdat de default niet altijd 10 is. Gebruik dus altijd een radix.
 
+### Use cases for converting to a number
+
+Er zijn meerdere redenen waarom je een string naar een nummer zou willen omzetten, maar de meest gebruikte is wanneer het nummer is ingevuld door de gebruiker in een tekstveld of wanneer het nummer vanuit de DOM gelezen wordt.
+
+Als je vergeet om een string naar een nummer om te zetten, zal het opsommen hiervan eruitzien als concatenation:
+```JS
+let a = 10;
+let b = "20"; // we forgot to convert it to a number
+a + b; // "1020" (concatenation instead of sum)
+``` 
+De `Number.parseInt()` method zal proberen om de string die het krijgt om te zetten naar een nummer. Het werkt het best wanneer de string begint met een nummer en eindigt met een andere value:
+```JS
+Number.parseInt("123abc", 10); // 123
+Number.parseInt("5 meters", 10); // 5
+```
