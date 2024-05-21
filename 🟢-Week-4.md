@@ -41,7 +41,6 @@ console.log(language); // "C++"
 language = "Python" // ❌ Type error: this will break your script 
 ```
 
-
 ## Let VS Const
 
 Als je niet zeker weet of je `let` of `const` moet gebruiken, hou dan deze regel aan: gebruik altijd `const`, totdat je er achter komt dat je de variabele later moet veranderen, verander het dan naar `let`.
