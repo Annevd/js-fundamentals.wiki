@@ -34,7 +34,7 @@ Dit is vooral handig als je een variabele wilt maken die verhoogf of verlaagd mo
 Variabelen die met `const` gedefinieerd zijn kunnen niet veranderen. Dat betekend dat je het `=` teken alleen bij het definiëren van een variabele kan gebruiken.
 
 **Bijvoorbeeld:**
-`` JS
+```JS
 const language = "C++"; // Cannot be re-assigned anymore
 console.log(language); // "C++"
 
