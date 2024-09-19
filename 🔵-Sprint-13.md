@@ -110,7 +110,8 @@ condition ? expressionWhenTrue : expressionWhenFalse
 
 Het wordt afgeraden deze te gebruiken, omdat het je code een stuk onleesbaarder maakt.
 
-# Arrays
+# Arrays I
+## Arrays
 
 Arrays in Javascript geven de mogelijkheid om meerdere elementen in dezelfde variabele op te slaan. Dit kunnen numbers, strings, booleans, arrays, objects en nog veel meer zijn. Deze kunnen mixed zijn in dezelfde array. 
 
@@ -122,7 +123,7 @@ const attendees = ["Sam", "Alex"]; // array of strings
 const values = [10, false, "John"]; // mixed
 ```
 
-## `.length` property
+### `.length` property
 
 Je kan het aantal elementen in een array krijgen met de `.length` property.
 
@@ -136,7 +137,7 @@ grades.length; // 4
 
 > `.length` is een property en geen fucntie. Daarom staat er geen `()` achter. 
 
-## Get element by index
+### Get element by index
 
 Vergelijkbaar met strings, kun je een element uit een array krijgen door de vierkante haak syntax `[]` te gebruiken met de index vanaf 0.
 
@@ -158,7 +159,7 @@ users.at(-2); //"Blane"
 users.at(-1); //"Crane"
 ```
 
-## Adding an element
+### Adding an element
 
 Je kan een element toevoegen door de `.push()` method te gebruiken.
 
@@ -173,7 +174,7 @@ console.log(numbers); // [10, 8, 13, 15, 20];
 
 `numbers.push(20)` geeft 5 terug, de lengte van de array. Dit is vaak verwarrend voor developers. `.push()` voegt een nieuw item toe aan de array maar geeft ook de nieuwe lengte terug van de array.
 
-## Arrays & const
+### Arrays & const
 
 Ook al waren de variabele numbers defined met `const`, konden we alsnog nieuwe data toe voegen. Dat is omdat `const` betekent dat je alleen de variabele kan toekennen wanneer het defined wordt. Maar dat betekent niet dat de variabele onveranderlijk is. De content kan wel veranderen.
 
