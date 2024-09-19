@@ -109,3 +109,32 @@ condition ? expressionWhenTrue : expressionWhenFalse
 ```
 
 Het wordt afgeraden deze te gebruiken, omdat het je code een stuk onleesbaarder maakt.
+
+# Arrays
+
+Arrays in Javascript geven de mogelijkheid om meerdere elementen in dezelfde variabele op te slaan. Dit kunnen numbers, strings, booleans, arrays, objects en nog veel meer zijn. Deze kunnen mixed zijn in dezelfde array. 
+
+**Bijvoorbeeld:**
+```JS
+const users = []; // empty array
+const grades = [10, 8, 13, 15]; // array of numbers
+const attendees = ["Sam", "Alex"]; // array of strings
+const values = [10, false, "John"]; // mixed
+```
+
+## `.length` property
+
+Je kan het aantal elementen in een array krijgen met de `.length` property.
+
+**Bijvoorbeeld:**
+```JS
+[].length; // 0
+
+const grades = [10, 8, 13, 15];
+grades.length; // 4
+```
+
+> `.length` is een property en geen fucntie. Daarom staat er geen `()` achter. 
+
+## Get element by index
+
