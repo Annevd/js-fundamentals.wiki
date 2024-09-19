@@ -138,3 +138,52 @@ grades.length; // 4
 
 ## Get element by index
 
+Vergelijkbaar met strings, kun je een element uit een array krijgen door de vierkante haak syntax `[]` te gebruiken met de index vanaf 0.
+
+**Bijvoorbeeld:**
+
+```JS
+const users = ["Sam", "Alex", "Charley"];
+users[1]; //"Alex"
+```
+
+Je kan ook de `.at(index)` gebruiken, die de negatieve getallen accepteerd en het dus makkelijker maakt om het laatste element van een array te vinden. Negatieve getallen tellen terug vanaf het laatste element in de array.
+
+**Bijvoorbeeld:**
+```JS
+const users = ["Sam", "Alex", "Charley", "Blane", "Crane"];
+users.at(0); //"Sam"
+users.at(1); //"Alex"
+users.at(-2); //"Blane"
+users.at(-1); //"Crane"
+```
+
+## Adding an element
+
+Je kan een element toevoegen door de `.push()` method te gebruiken.
+
+**Bijvoorbeeld:**
+```JS
+const numbers = [10, 8, 13, 15];
+numbers.push(20); // returns 5 (the new length of the array)
+console.log(numbers); // [10, 8, 13, 15, 20];
+```
+
+> **Warning:** `Array.push()` returns the new length of the array.
+
+`numbers.push(20)` geeft 5 terug, de lengte van de array. Dit is vaak verwarrend voor developers. `.push()` voegt een nieuw item toe aan de array maar geeft ook de nieuwe lengte terug van de array.
+
+## Arrays & const
+
+Ook al waren de variabele numbers defined met `const`, konden we alsnog nieuwe data toe voegen. Dat is omdat `const` betekent dat je alleen de variabele kan toekennen wanneer het defined wordt. Maar dat betekent niet dat de variabele onveranderlijk is. De content kan wel veranderen.
+
+Het voordeel is dat wanneer je het defined als een array, het altijd een array zal blijven wat betekent dat je veilig array methods erop kan toepassen. De array content kan veranderen.
+
+**Bijvoorbeeld:**
+```JS
+const numbers = []; // start with empty array
+numbers.push(10); // returns 1 (new length of array)
+console.log(numbers); // [10] (still an array but content changed)
+numbers.push(20); // returns 2 (new length of array)
+console.log(numbers); // [10, 20] (still an array but content changed)
+```
