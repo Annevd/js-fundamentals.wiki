@@ -124,4 +124,4 @@ Zal de functie 10 of 20 returnen?:
 De functie zal 20 returnen omdat het returned vanuit de buitenste functie.
 
 
-
+# Arrays II & callbacks
